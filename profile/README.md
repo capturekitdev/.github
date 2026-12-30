@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.capturekit.dev"><img src="https://raw.githubusercontent.com/capturekitdev/.github/main/profile/banner.png" alt="CaptureKit – Screenshot API capture any website at scale" width="100%"></a>
+  <a href="https://www.capturekit.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=org-profile"><img src="https://raw.githubusercontent.com/capturekitdev/.github/main/profile/banner.png" alt="CaptureKit – Screenshot API capture any website at scale" width="100%"></a>
 </p>
 
 <p align="center">
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Website](https://img.shields.io/badge/Website-capturekit.dev-111827)](https://www.capturekit.dev) [![Get API key](https://img.shields.io/badge/Get%20an%20API%20key-111827)](https://app.capturekit.dev/register) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://app.capturekit.dev/openapi)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Website](https://img.shields.io/badge/Website-capturekit.dev-111827)](https://www.capturekit.dev?utm_source=github&utm_medium=referral&utm_campaign=org-profile) [![Get API key](https://img.shields.io/badge/Get%20an%20API%20key-111827)](https://app.capturekit.dev/register?utm_source=github&utm_medium=referral&utm_campaign=org-profile) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://app.capturekit.dev/openapi)
 
 </p>
 
@@ -53,4 +53,4 @@ Use CaptureKit from your own language with a typed client:
 
 ---
 
-💬 [Discord](https://discord.gg/CFj3ph8aHU) · 📚 [API reference](https://app.capturekit.dev/openapi) · 🔑 [Get your API key](https://app.capturekit.dev/register) · 🌐 [www.capturekit.dev](https://www.capturekit.dev)
+💬 [Discord](https://discord.gg/CFj3ph8aHU) · 📚 [API reference](https://app.capturekit.dev/openapi) · 🔑 [Get your API key](https://app.capturekit.dev/register?utm_source=github&utm_medium=referral&utm_campaign=org-profile) · 🌐 [www.capturekit.dev](https://www.capturekit.dev?utm_source=github&utm_medium=referral&utm_campaign=org-profile)
